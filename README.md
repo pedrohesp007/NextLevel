@@ -101,7 +101,7 @@ Execute o arquivo `database.sql`, localizado na raiz do projeto, utilizando o My
 Para verificar a criação das tabelas, execute:
 
 ```sql
-USE gamevault;
+USE nextlevel;
 
 SHOW TABLES;
 ```
@@ -130,7 +130,7 @@ cp .env.example .env
 Configure as seguintes variáveis:
 
 ```env
-DB_URL=jdbc:mysql://localhost:3306/gamevault
+DB_URL=jdbc:mysql://localhost:3306/nextlevel
 DB_USER=root
 DB_PASSWORD=
 ```
@@ -143,7 +143,7 @@ DB_PASSWORD=
 
 Preencha `DB_PASSWORD` com a senha do seu MySQL (deixe vazia somente se o usuário não possuir senha). Ajuste `DB_USER` e `DB_URL` conforme o ambiente local. Nenhuma chave de API é necessária.
 
-O nome do banco permanece `gamevault` para manter a compatibilidade com o script SQL e as configurações existentes.
+O banco de dados utilizado pela aplicação é denominado nextlevel e sua estrutura é criada por meio do arquivo database.sql.
 
 O arquivo `.env` contém informações sensíveis e não deve ser compartilhado ou enviado ao GitHub.
 

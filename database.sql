@@ -1,8 +1,8 @@
-CREATE DATABASE IF NOT EXISTS gamevault
+CREATE DATABASE IF NOT EXISTS nextlevel
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 
-USE gamevault;
+USE nextlevel;
 
 CREATE TABLE IF NOT EXISTS colecoes (
                                         id INT AUTO_INCREMENT PRIMARY KEY,
